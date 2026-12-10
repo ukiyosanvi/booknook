@@ -22,6 +22,6 @@ services:
       - api
 
 volumes:
-  data_db:
+  booknook-data:
 
 
